@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.rre.roomrent2026",
+        "sha256_cert_fingerprints": ["74:16:0D:84:C2:54:84:37:A6:D1:3F:B4:92:09:DE:C7:58:8C:64:B7:34:AB:31:B2:02:97:75:20:DD:3C:09:C0"]
+      }
+    }]
